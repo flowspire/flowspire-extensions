@@ -8,7 +8,10 @@
       "kind": "productivity",
       "description": "Keep your schedule and Flowspire plans together.",
       "author": "Flowspire Community",
-      "source_url": "https://github.com/flowspire/Flowspire"
+      "source_url": "https://github.com/flowspire/Flowspire",
+      "logo_url": "https://raw.githubusercontent.com/flowspire/flowspire-extensions/main/assets/calendar-sync/logo.png",
+      "background_url": "https://raw.githubusercontent.com/flowspire/flowspire-extensions/main/assets/calendar-sync/background.png",
+      "socials": []
     },
     {
       "id": "markdown-export",
@@ -17,7 +20,10 @@
       "kind": "export",
       "description": "Export workspace notes as portable Markdown files.",
       "author": "Flowspire Community",
-      "source_url": "https://github.com/flowspire/Flowspire"
+      "source_url": "https://github.com/flowspire/Flowspire",
+      "logo_url": "https://raw.githubusercontent.com/flowspire/flowspire-extensions/main/assets/markdown-export/logo.png",
+      "background_url": "https://raw.githubusercontent.com/flowspire/flowspire-extensions/main/assets/markdown-export/background.png",
+      "socials": []
     },
     {
       "id": "focus-sounds",
@@ -26,7 +32,10 @@
       "kind": "focus",
       "description": "Add ambient sound options to focused work sessions.",
       "author": "Flowspire Community",
-      "source_url": "https://github.com/flowspire/Flowspire"
+      "source_url": "https://github.com/flowspire/Flowspire",
+      "logo_url": "https://raw.githubusercontent.com/flowspire/flowspire-extensions/main/assets/focus-sounds/logo.png",
+      "background_url": "https://raw.githubusercontent.com/flowspire/flowspire-extensions/main/assets/focus-sounds/background.png",
+      "socials": []
     },
     {
       "id": "quick-capture",
@@ -35,7 +44,10 @@
       "kind": "capture",
       "description": "Save a thought quickly and organize it later.",
       "author": "Flowspire Community",
-      "source_url": "https://github.com/flowspire/Flowspire"
+      "source_url": "https://github.com/flowspire/Flowspire",
+      "logo_url": "https://raw.githubusercontent.com/flowspire/flowspire-extensions/main/assets/quick-capture/logo.png",
+      "background_url": "https://raw.githubusercontent.com/flowspire/flowspire-extensions/main/assets/quick-capture/background.png",
+      "socials": []
     }
   ]
 }

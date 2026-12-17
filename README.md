@@ -17,8 +17,11 @@ The top-level object contains a `schema_version` and an `extensions` array. Each
 - `description`: one-line summary
 - `author`: publisher name
 - `source_url`: project or source page
+- `logo_url`: optional HTTPS URL to an SVG or raster logo
+- `background_url`: optional HTTPS URL to an SVG or raster card background
+- `socials`: optional list of `{ "label", "url" }` links, such as a community or social profile
 
-IDs must be unique. Keep descriptions concise and use HTTPS links. Flowspire preserves installation choices by ID, so do not rename or reuse an ID for a different extension.
+Keep artwork in the repository under `assets/<extension-id>/` and use the raw-content URL in the catalog. Keep descriptions concise and all links on HTTPS. IDs must be unique. Flowspire preserves installation choices by ID, so do not rename or reuse an ID for a different extension.
 
 ## Contributing
 

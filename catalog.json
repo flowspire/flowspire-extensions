@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "extensions": [
+    {
+      "id": "calendar-sync",
+      "name": "Calendar Sync",
+      "version": "1.0.0",
+      "kind": "productivity",
+      "description": "Keep your schedule and Flowspire plans together.",
+      "author": "Flowspire Community",
+      "source_url": "https://github.com/flowspire/Flowspire"
+    },
+    {
+      "id": "markdown-export",
+      "name": "Markdown Export",
+      "version": "1.2.0",
+      "kind": "export",
+      "description": "Export workspace notes as portable Markdown files.",
+      "author": "Flowspire Community",
+      "source_url": "https://github.com/flowspire/Flowspire"
+    },
+    {
+      "id": "focus-sounds",
+      "name": "Focus Sounds",
+      "version": "0.8.1",
+      "kind": "focus",
+      "description": "Add ambient sound options to focused work sessions.",
+      "author": "Flowspire Community",
+      "source_url": "https://github.com/flowspire/Flowspire"
+    },
+    {
+      "id": "quick-capture",
+      "name": "Quick Capture",
+      "version": "1.0.0",
+      "kind": "capture",
+      "description": "Save a thought quickly and organize it later.",
+      "author": "Flowspire Community",
+      "source_url": "https://github.com/flowspire/Flowspire"
+    }
+  ]
+}

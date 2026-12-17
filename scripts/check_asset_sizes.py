@@ -12,7 +12,7 @@ EXPECTED = {"logo.png": (128, 128), "background.png": (1200, 260)}
 
 def png_dimensions(path: Path) -> tuple[int, int]:
     data = path.read_bytes()
-    if len(data) < 24 or data[:8] != b"\\x89PNG\\r\\n\\x1a\\n" or data[12:16] != b"IHDR":
+    if len(data) < 24 or data[:8] != b"\x89PNG\r\n\x1a\n" or data[12:16] != b"IHDR":
         raise ValueError(f"{path}: not a valid PNG")
     return struct.unpack(">II", data[16:24])
 
@@ -40,7 +40,7 @@ def main() -> int:
                     f"got {actual[0]}x{actual[1]}"
                 )
     if errors:
-        print("\\n".join(errors), file=sys.stderr)
+        print("\n".join(errors), file=sys.stderr)
         return 1
     print(f"Validated logo and background sizes for {len(folders)} extensions.")
     return 0
